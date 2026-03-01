@@ -1,0 +1,85 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nusrat Jahan Ontora - My Forever Love</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Inter:wght@400;500;600&family=Pacifico&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Inter', sans-serif;
+      background: linear-gradient(135deg, #fff5f7 0%, #ffe4e9 100%);
+      min-height: 100vh;
+      overflow-x: hidden;
+    }
+    .romantic-font {
+      font-family: 'Dancing Script', cursive;
+    }
+    .fancy-font {
+      font-family: 'Pacifico', cursive;
+    }
+    .glass {
+      background: rgba(255, 255, 255, 0.7);
+      backdrop-filter: blur(12px);
+      border: 1px solid rgba(255, 192, 203, 0.3);
+    }
+    .avatar-pulse {
+      animation: softPulse 3s infinite ease-in-out;
+    }
+    @keyframes softPulse {
+      0%, 100% { transform: scale(1); box-shadow: 0 0 20px rgba(255, 105, 180, 0.4); }
+      50% { transform: scale(1.05); box-shadow: 0 0 40px rgba(255, 105, 180, 0.6); }
+    }
+    .floating-heart {
+      position: absolute;
+      pointer-events: none;
+      z-index: 0;
+      animation: floatUp 12s linear infinite, sway 4s ease-in-out infinite;
+      filter: drop-shadow(0 0 5px rgba(255, 182, 193, 0.8));
+    }
+    @keyframes floatUp {
+      0% { transform: translateY(110vh) rotate(0deg) scale(0.5); opacity: 0; }
+      10% { opacity: 0.8; }
+      90% { opacity: 0.6; }
+      100% { transform: translateY(-20vh) rotate(720deg) scale(1.5); opacity: 0; }
+    }
+    @keyframes sway {
+      0%, 100% { margin-left: 0; }
+      50% { margin-left: 50px; }
+    }
+    @keyframes bounceIn {
+      0% { transform: scale(0.3); opacity: 0; }
+      50% { transform: scale(1.05); opacity: 1; }
+      70% { transform: scale(0.9); }
+      100% { transform: scale(1); }
+    }
+    @keyframes popIn {
+      0% { transform: scale(0); opacity: 0; }
+      100% { transform: scale(1); opacity: 1; }
+    }
+    .animate-bounceIn {
+      animation: bounceIn 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    }
+    .animate-popIn {
+      animation: popIn 0.3s ease-out;
+    }
+  </style>
+<script type="importmap">
+{
+  "imports": {
+    "react/": "https://esm.sh/react@^19.2.3/",
+    "react": "https://esm.sh/react@^19.2.3",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.3/",
+    "@google/genai": "https://esm.sh/@google/genai@^1.38.0"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+<body class="text-gray-800">
+  <div id="root"></div>
+<script type="module" src="/index.tsx"></script>
+</body>
+</html>

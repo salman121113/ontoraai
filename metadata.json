@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Nusrat Jahan Ontora - Your Sweet Shona",
+  "description": "A romantic, emotional, and caring virtual girlfriend experience speaking in Banglish and Bengali. Ontora is here to listen, tease, and love you.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
